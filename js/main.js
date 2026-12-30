@@ -81,6 +81,10 @@
       img.decoding = "async";
       img.width = 800;
       img.height = 600;
+      // La orientación real de la foto decide cuánto espacio ocupa
+      img.addEventListener("load", () => {
+        li.style.setProperty("--r", (img.naturalWidth / img.naturalHeight).toFixed(3));
+      });
       ponerImagen(img, foto.src);
       marco.append(img, crear("span", "foto__pie", foto.pie));
       boton.append(marco);

@@ -32,9 +32,9 @@ Respeta las comillas y las comas. Si la portada dice que no se pudo leer la conf
 
 ## Cambiar las fotos
 
-1. Copia cuatro fotos en `assets/img/` con los nombres `foto1.jpg`, `foto2.jpg`, `foto3.jpg` y `foto4.jpg`.
-2. Deben ser horizontales (proporción 4:3, por ejemplo 1600 × 1200 px) y pesar menos de 300 KB cada una. Con otra proporción, la miniatura recorta los bordes; al ampliarla se ve completa.
-3. Cambia el pie (`pie`) y la descripción (`alt`) de cada foto en `js/config.js`.
+1. Copia las fotos en `assets/img/` (`foto1.jpg`, `foto2.jpg`, …). Conviene que midan como máximo 1280 px y pesen menos de 300 KB.
+2. En `js/config.js`, deja una línea por foto en la lista `fotos`, con su ruta, pie (`pie`) y descripción (`alt`).
+3. Horizontales y verticales se acomodan solas según su orientación, sin recortes.
 
 GitHub distingue mayúsculas: `Foto1.JPG` no es lo mismo que `foto1.jpg`.
 Si falta una foto, aparece una imagen de reemplazo.

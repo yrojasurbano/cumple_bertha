@@ -22,12 +22,20 @@ window.CONFIG = {
     volumen: 0.6 // de 0 a 1
   },
 
-  // Cuatro fotos horizontales. "alt" describe la imagen para lectores de pantalla.
+  // Fotos de la galería, en el orden en que se muestran. Puedes añadir o quitar líneas.
+  // Horizontales y verticales se acomodan solas. "alt" describe la imagen para lectores de pantalla.
   fotos: [
-    { src: "assets/img/foto1.jpg", pie: "Sonrisas que iluminan", alt: "Grupo sonriendo alrededor de una mesa durante un almuerzo en un restaurante" },
-    { src: "assets/img/foto2.jpg", pie: "Momentos inolvidables", alt: "Segunda foto del álbum de cumpleaños" },
-    { src: "assets/img/foto3.jpg", pie: "Siempre juntos", alt: "Tercera foto del álbum de cumpleaños" },
-    { src: "assets/img/foto4.jpg", pie: "Y lo que falta por vivir", alt: "Cuarta foto del álbum de cumpleaños" }
+    { src: "assets/img/foto1.jpg", pie: "¡Feliz cumpleaños!", alt: "Grupo en la oficina con un globo de cumpleaños y regalos" },
+    { src: "assets/img/foto2.jpg", pie: "Flores y globos", alt: "Compañeras posando con un ramo de flores y globos" },
+    { src: "assets/img/foto3.jpg", pie: "Momentos que se celebran", alt: "Cinco compañeras sonriendo con flores y globos" },
+    { src: "assets/img/foto4.jpg", pie: "El pastel", alt: "Dos compañeras cortando juntas un pastel" },
+    { src: "assets/img/foto5.jpg", pie: "Noche criolla", alt: "Grupo posando de pie frente al cartel de una noche criolla" },
+    { src: "assets/img/foto6.jpg", pie: "Juntos en cada evento", alt: "Grupo posando en un evento cultural frente a una pantalla" },
+    { src: "assets/img/foto7.jpg", pie: "Buena mesa, buena compañía", alt: "Grupo alrededor de una mesa larga en un restaurante" },
+    { src: "assets/img/foto8.jpg", pie: "Sonrisas que iluminan", alt: "Grupo sonriendo alrededor de una mesa durante un almuerzo" },
+    { src: "assets/img/foto9.jpg", pie: "De paseo", alt: "Grupo reunido junto a un árbol en la calle" },
+    { src: "assets/img/foto10.jpg", pie: "El gran equipo", alt: "Foto grupal numerosa al aire libre con chalecos morados" },
+    { src: "assets/img/foto11.jpg", pie: "Siempre con la palabra justa", alt: "Una compañera habla con micrófono ante el público de un auditorio" }
   ],
 
   velas: 5, // entre 1 y 7
