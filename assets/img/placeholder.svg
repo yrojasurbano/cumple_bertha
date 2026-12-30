@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#FFD6E0"/>
+  <path transform="translate(100 -100)" d="M300 440C170 360 160 280 215 250c38-20 72 0 85 32 13-32 47-52 85-32 55 30 45 110-85 190z" fill="#EE769A"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="40" fill="#55234A">Tu foto aquí</text>
+</svg>

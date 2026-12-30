@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>¡Una sorpresa de cumpleaños! 🎁</title>
+  <meta name="description" content="Alguien preparó una sorpresa de cumpleaños para ti. Ábrela.">
+  <meta name="theme-color" content="#FFD6E0">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Vista previa al compartir. Las redes sociales no ejecutan JavaScript:
+       si cambias de usuario o de repositorio, actualiza estas URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="¡Tienes una sorpresa de cumpleaños! 🎁">
+  <meta property="og:description" content="El equipo de Geomática te preparó música, velas, fotos y una carta.">
+  <meta property="og:url" content="https://yrojasurbano.github.io/cumple_bertha/">
+  <meta property="og:image" content="https://yrojasurbano.github.io/cumple_bertha/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Regalo rosa con el texto: Tienes una sorpresa">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="cerrado">
+  <noscript><p class="sin-js">Activa JavaScript para abrir tu sorpresa 🎁</p></noscript>
+
+  <!-- 1. Portada -->
+  <section id="portada" class="portada" aria-labelledby="portada-titulo">
+    <div class="portada__caja">
+      <div class="regalo" aria-hidden="true">
+        <div class="regalo__tapa"><span class="regalo__lazo"></span></div>
+        <div class="regalo__base"></div>
+      </div>
+      <h2 id="portada-titulo" class="titulo">Tienes una sorpresa</h2>
+      <p id="portada-texto">Alguien preparó algo muy especial para ti.</p>
+      <button type="button" id="btn-abrir" class="boton boton--grande">Abrir sorpresa</button>
+    </div>
+  </section>
+
+  <!-- Capas decorativas -->
+  <div id="efectos" class="efectos" aria-hidden="true"></div>
+  <div id="mensajes" class="mensajes" aria-hidden="true"></div>
+
+  <main id="contenido" inert>
+    <!-- 2. Encabezado -->
+    <header class="hero">
+      <p id="fecha" class="hero__fecha" hidden></p>
+      <h1 id="saludo" class="titulo hero__titulo" tabindex="-1">
+        <span class="solo-lector" id="saludo-lector">¡Feliz cumpleaños!</span>
+        <span id="saludo-visible" class="escritura" aria-hidden="true"></span>
+      </h1>
+      <p id="subtitulo" class="hero__sub"></p>
+      <a href="#galeria" class="hero__bajar">Desliza para ver más <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <!-- 3. Galería -->
+    <section id="galeria" class="seccion revelar" aria-labelledby="galeria-titulo">
+      <h2 id="galeria-titulo" class="titulo">Nuestros recuerdos</h2>
+      <p class="ayuda">Toca una foto para verla en grande.</p>
+      <ul id="fotos" class="galeria"></ul>
+    </section>
+
+    <!-- 4. Pastel -->
+    <section class="seccion revelar" aria-labelledby="pastel-titulo">
+      <h2 id="pastel-titulo" class="titulo">Sopla las velitas</h2>
+      <p class="ayuda">Toca cada vela para apagarla.</p>
+      <div class="pastel">
+        <div id="velas" class="pastel__velas" role="group" aria-label="Velas del pastel"></div>
+        <div class="pastel__piso pastel__piso--alto" aria-hidden="true"></div>
+        <div class="pastel__piso pastel__piso--bajo" aria-hidden="true"></div>
+        <div class="pastel__plato" aria-hidden="true"></div>
+      </div>
+      <p id="deseo" class="deseo titulo" role="status"></p>
+      <button type="button" id="btn-encender" class="boton boton--suave" hidden>Encender de nuevo</button>
+    </section>
+
+    <!-- 5. Tarjetas -->
+    <section class="seccion revelar" aria-labelledby="deseos-titulo">
+      <h2 id="deseos-titulo" class="titulo">Buenos deseos</h2>
+      <p class="ayuda">Toca las tarjetas para voltearlas.</p>
+      <ul id="tarjetas" class="tarjetas"></ul>
+    </section>
+
+    <!-- 6. Carta -->
+    <section class="seccion revelar" aria-labelledby="carta-titulo">
+      <h2 id="carta-titulo" class="titulo">Una carta para ti</h2>
+      <p class="ayuda">Toca el sobre para abrirlo.</p>
+      <button type="button" id="sobre" class="sobre" aria-expanded="false" aria-controls="carta">
+        <span class="sobre__fondo" aria-hidden="true"></span>
+        <span class="sobre__hoja" aria-hidden="true"></span>
+        <span class="sobre__frente" aria-hidden="true"></span>
+        <span class="sobre__solapa" aria-hidden="true"></span>
+        <span class="sobre__sello" aria-hidden="true">♥</span>
+        <span class="solo-lector" id="sobre-texto">Abrir la carta</span>
+      </button>
+      <article id="carta" class="carta" tabindex="-1" hidden></article>
+    </section>
+
+    <!-- 7. Cierre -->
+    <footer class="seccion cierre revelar">
+      <h2 id="cierre-titulo" class="titulo">Gracias por celebrar</h2>
+      <p id="cierre-texto"></p>
+      <button type="button" id="btn-otra" class="boton boton--grande">Celebrar otra vez</button>
+    </footer>
+  </main>
+
+  <!-- Control de música -->
+  <div id="reproductor" class="reproductor" hidden>
+    <label class="reproductor__volumen">
+      <span class="solo-lector">Volumen de la música</span>
+      <input type="range" id="volumen" min="0" max="100" step="5" value="60">
+    </label>
+    <button type="button" id="btn-musica" class="reproductor__boton" aria-label="Reproducir música">
+      <span id="icono-musica" aria-hidden="true">▶</span>
+    </button>
+  </div>
+
+  <!-- Foto ampliada -->
+  <dialog id="visor" class="visor" aria-label="Foto ampliada">
+    <figure class="polaroid polaroid--grande">
+      <img id="visor-img" alt="">
+      <figcaption id="visor-pie"></figcaption>
+    </figure>
+    <button type="button" id="visor-cerrar" class="boton">Cerrar</button>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
